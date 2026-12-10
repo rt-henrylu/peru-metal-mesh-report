@@ -1,0 +1,908 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>秘鲁金属网市场热度调研报告（2026年12月）</title>
+<style>
+  :root{
+    --bg:#f5f7fa;
+    --paper:#ffffff;
+    --ink:#12233f;
+    --ink-2:#3d4f6b;
+    --muted:#6b7a90;
+    --line:#e2e8f0;
+    --brand:#0b3d6b;
+    --brand-2:#0b6e4f;
+    --accent:#c62828;
+    --gold:#c99a2e;
+    --chip:#eef3f8;
+    --green:#0b7a55;
+    --red:#b3261e;
+    --shadow:0 2px 10px rgba(18,35,63,.07), 0 12px 36px rgba(18,35,63,.06);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    background:
+      radial-gradient(1200px 500px at 90% -100px, #e7eef8 0%, rgba(231,238,248,0) 60%),
+      var(--bg);
+    color:var(--ink);
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans CJK SC","Source Han Sans SC",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    font-size:15px;
+    line-height:1.75;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:#0b5cad;text-decoration:none;border-bottom:1px solid rgba(11,92,173,.25)}
+  a:hover{border-bottom-color:#0b5cad}
+  .wrap{max-width:1040px;margin:0 auto;padding:0 28px 64px}
+  /* ---------- header ---------- */
+  header.hero{
+    background:
+      linear-gradient(135deg,#0a2947 0%, #0b3d6b 45%, #0b5a53 100%);
+    color:#eaf2fb;
+    padding:46px 0 40px;
+    position:relative;
+    overflow:hidden;
+  }
+  header.hero::after{
+    content:"";position:absolute;right:-140px;top:-160px;width:520px;height:520px;border-radius:50%;
+    background:radial-gradient(circle at 30% 30%, rgba(201,154,46,.35), rgba(201,154,46,0) 62%);
+    pointer-events:none;
+  }
+  .hero .wrap{padding-bottom:0}
+  .eyebrow{
+    display:inline-block;font-size:12px;letter-spacing:.22em;text-transform:uppercase;
+    color:#ffd97a;border:1px solid rgba(255,217,122,.5);border-radius:999px;padding:4px 14px;margin-bottom:18px;
+  }
+  h1{font-size:34px;line-height:1.3;margin:0 0 12px;font-weight:800;letter-spacing:.01em}
+  .hero .sub{font-size:16px;color:#cfe0f2;margin:0 0 22px;max-width:820px}
+  .hero-meta{display:flex;flex-wrap:wrap;gap:10px 22px;font-size:13px;color:#b9cde4;margin-bottom:26px}
+  .hero-meta span b{color:#fff;font-weight:600}
+  .answer{
+    background:rgba(255,255,255,.08);
+    border:1px solid rgba(255,217,122,.45);
+    border-radius:14px;
+    padding:18px 22px;
+    display:flex;gap:16px;align-items:flex-start;
+    backdrop-filter:blur(2px);
+  }
+  .answer .tag{
+    flex:0 0 auto;font-size:12px;font-weight:700;letter-spacing:.08em;color:#0a2947;
+    background:#ffd97a;border-radius:8px;padding:5px 10px;margin-top:3px;
+  }
+  .answer p{margin:0;font-size:17px;color:#fff;line-height:1.65}
+  .answer p strong{color:#ffe6a3}
+  /* ---------- nav ---------- */
+  nav.toc{
+    background:var(--paper);border-radius:14px;box-shadow:var(--shadow);
+    margin:-26px 0 34px;padding:14px 20px;display:flex;flex-wrap:wrap;gap:6px 18px;
+    position:relative;z-index:2;font-size:13.5px;
+  }
+  nav.toc a{color:var(--ink-2);border-bottom:none;padding:3px 2px}
+  nav.toc a:hover{color:var(--brand);border-bottom:1px solid var(--brand)}
+  /* ---------- KPI ---------- */
+  .kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:0 0 40px}
+  .kpi{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:16px 18px;box-shadow:var(--shadow)}
+  .kpi .k-label{font-size:12.5px;color:var(--muted);letter-spacing:.04em;margin-bottom:6px}
+  .kpi .k-value{font-size:23px;font-weight:800;color:var(--brand);line-height:1.25}
+  .kpi .k-value small{font-size:13px;font-weight:600;color:var(--ink-2)}
+  .kpi .k-note{font-size:12px;color:var(--muted);margin-top:4px}
+  .kpi.highlight{background:linear-gradient(160deg,#0b3d6b,#0b5a53);border:none;color:#fff}
+  .kpi.highlight .k-label{color:#bcd6ee}
+  .kpi.highlight .k-value{color:#fff}
+  .kpi.highlight .k-value small{color:#ffe6a3}
+  .kpi.highlight .k-note{color:#a9c6e0}
+  /* ---------- sections ---------- */
+  section{margin:0 0 44px}
+  h2{
+    font-size:23px;margin:0 0 6px;font-weight:800;color:var(--brand);letter-spacing:.01em;
+    display:flex;align-items:center;gap:12px;
+  }
+  h2 .no{
+    flex:0 0 auto;width:34px;height:34px;border-radius:10px;background:var(--brand);color:#fff;
+    display:inline-flex;align-items:center;justify-content:center;font-size:15px;font-weight:800;
+  }
+  .lead{color:var(--ink-2);font-size:15px;margin:0 0 20px}
+  h3{font-size:17px;margin:26px 0 8px;color:var(--ink);font-weight:700}
+  h3 .h3-tag{font-size:12px;font-weight:600;color:var(--brand-2);background:#e7f3ee;border-radius:6px;padding:2px 8px;margin-left:8px;vertical-align:2px}
+  p{margin:0 0 12px}
+  ul,ol{margin:0 0 14px;padding-left:22px}
+  li{margin:5px 0}
+  .card{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:22px 26px;box-shadow:var(--shadow);margin:0 0 20px}
+  .card.tight{padding:18px 22px}
+  .grid-2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  .note{
+    background:#f2f7ff;border-left:4px solid #7aa7d6;border-radius:0 10px 10px 0;
+    padding:12px 18px;font-size:13.5px;color:#27476e;margin:16px 0;
+  }
+  .warn{
+    background:#fff7f2;border-left:4px solid var(--accent);border-radius:0 10px 10px 0;
+    padding:12px 18px;font-size:13.5px;color:#7a2a14;margin:16px 0;
+  }
+  .source-ref{font-size:11.5px;color:#0b5cad;vertical-align:super;line-height:0;white-space:nowrap}
+  /* ---------- tables ---------- */
+  table{width:100%;border-collapse:collapse;font-size:13.5px;background:var(--paper)}
+  .table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:12px;margin:12px 0 18px}
+  th{
+    background:#eef3f9;color:#1b3556;font-weight:700;text-align:left;padding:11px 12px;
+    border-bottom:1px solid var(--line);white-space:nowrap;font-size:12.8px;
+  }
+  td{padding:10px 12px;border-bottom:1px solid #eef2f7;vertical-align:top}
+  tr:last-child td{border-bottom:none}
+  tbody tr:nth-child(even){background:#fbfcfe}
+  td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+  .rank{display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:6px;background:#dfe8f2;color:#1b3556;font-weight:800;font-size:12px}
+  .rank.first{background:var(--gold);color:#fff}
+  .up{color:var(--green);font-weight:700}
+  .down{color:var(--red);font-weight:700}
+  .flat{color:var(--muted);font-weight:600}
+  /* ---------- bars ---------- */
+  .barchart{margin:10px 0 4px}
+  .bar-row{display:grid;grid-template-columns:170px 1fr 110px;gap:10px;align-items:center;margin:7px 0;font-size:13px}
+  .bar-row .b-label{color:var(--ink-2);line-height:1.35}
+  .bar-row .b-label small{display:block;color:var(--muted);font-size:11px}
+  .bar-track{background:#eef2f7;border-radius:6px;height:20px;overflow:hidden;position:relative}
+  .bar-fill{height:100%;border-radius:6px;background:linear-gradient(90deg,#0b5a8f,#0b3d6b);min-width:2px}
+  .bar-fill.gold{background:linear-gradient(90deg,#e0b34e,#c99a2e)}
+  .bar-fill.green{background:linear-gradient(90deg,#2e9d74,#0b7a55)}
+  .bar-fill.red{background:linear-gradient(90deg,#d86a5e,#b3261e)}
+  .bar-row .b-val{text-align:right;font-weight:700;color:var(--ink);font-variant-numeric:tabular-nums;white-space:nowrap}
+  .bar-row.hot .b-label{color:#8a5a00;font-weight:700}
+  .legend{font-size:12px;color:var(--muted);margin:8px 0 0}
+  /* ---------- trend chart (columns) ---------- */
+  .cols{display:flex;align-items:flex-end;gap:18px;height:190px;margin:12px 0 0;padding:0 6px;border-bottom:1px solid var(--line)}
+  .col{flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%;position:relative}
+  .col .c-bar{width:100%;max-width:64px;border-radius:8px 8px 0 0;background:linear-gradient(180deg,#2f7db8,#0b3d6b);position:relative}
+  .col .c-bar.hot{background:linear-gradient(180deg,#e0b34e,#b8860b)}
+  .col .c-val{font-size:12px;font-weight:700;color:var(--ink-2);margin-bottom:5px;white-space:nowrap}
+  .col .c-year{font-size:12px;color:var(--muted);margin-top:7px}
+  /* ---------- product profile ---------- */
+  .profiles{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  .profile{border:1px solid var(--line);border-radius:14px;padding:18px 20px;background:var(--paper)}
+  .profile h4{margin:0 0 6px;font-size:15.5px;color:var(--ink)}
+  .profile .p-meta{font-size:12px;color:var(--muted);margin-bottom:8px}
+  .profile p{font-size:13.5px;margin:0 0 8px}
+  .profile .p-stats{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+  .pill{font-size:11.5px;background:var(--chip);color:var(--ink-2);border-radius:999px;padding:3px 9px}
+  .pill.hot{background:#fff3d6;color:#8a5a00;font-weight:700}
+  .pill.good{background:#e7f3ee;color:#0b5a3c;font-weight:700}
+  .pill.bad{background:#fdecea;color:#8c1d18;font-weight:700}
+  /* ---------- sources ---------- */
+  ol.sources{padding-left:0;list-style:none;counter-reset:src;margin:0}
+  ol.sources li{
+    counter-increment:src;position:relative;padding:12px 14px 12px 46px;border:1px solid var(--line);
+    border-radius:12px;background:var(--paper);margin:0 0 10px;font-size:13px;line-height:1.6;
+  }
+  ol.sources li::before{
+    content:counter(src);position:absolute;left:14px;top:12px;width:22px;height:22px;border-radius:6px;
+    background:var(--brand);color:#fff;font-weight:800;font-size:12px;display:flex;align-items:center;justify-content:center;
+  }
+  ol.sources .src-title{font-weight:700;color:var(--ink)}
+  ol.sources .src-meta{color:var(--muted);font-size:12px;margin-top:2px}
+  ol.sources .src-use{color:var(--ink-2);font-size:12.5px;margin-top:3px}
+  /* ---------- misc ---------- */
+  .disclaimer{font-size:12px;color:var(--muted);border-top:1px solid var(--line);padding-top:18px;margin-top:36px}
+  .footer{font-size:12px;color:#8fa0b5;text-align:center;padding:26px 0 0}
+  .divider{height:1px;background:var(--line);margin:26px 0}
+  code{background:#eef2f7;border-radius:4px;padding:1px 5px;font-size:12.5px;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+  @media (max-width:820px){
+    .kpis{grid-template-columns:1fr 1fr}
+    .grid-2,.profiles{grid-template-columns:1fr}
+    .bar-row{grid-template-columns:120px 1fr 90px}
+    h1{font-size:26px}
+    .wrap{padding:0 16px 48px}
+    .cols{gap:8px}
+  }
+  @media print{
+    body{background:#fff}
+    header.hero{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+    nav.toc{display:none}
+    .card,.kpi{box-shadow:none}
+    section{page-break-inside:avoid}
+  }
+
+  /* ---------- peru additions ---------- */
+  .why-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  .why{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:18px 20px;box-shadow:var(--shadow)}
+  .why h4{margin:0 0 8px;font-size:15px;color:var(--brand)}
+  .why .num-badge{display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:6px;background:#fff3d6;color:#8a5a00;font-weight:800;font-size:12px;margin-right:8px;vertical-align:1px}
+  .spec-tag{display:inline-block;background:#eef3f9;border-radius:6px;padding:2px 8px;font-size:12px;color:#1b3556;font-weight:600;margin:2px 3px 2px 0;white-space:nowrap}
+  .company-table td:first-child{min-width:150px}
+  .company-table td{font-size:12.8px}
+  .company-table .cn{font-weight:700;color:var(--ink)}
+  .company-table .en{display:block;font-size:11.5px;color:var(--muted)}
+  .role-tag{font-size:11px;font-weight:700;border-radius:5px;padding:1px 6px;white-space:nowrap}
+  .role-mfg{background:#e7f3ee;color:#0b5a3c}
+  .role-imp{background:#eef3f8;color:#0b3d6b}
+  .role-retail{background:#fdf1e3;color:#8a4b00}
+  .role-proj{background:#f0ecfa;color:#4b2f8a}
+  .src-lang{font-size:10.5px;font-weight:700;border-radius:4px;padding:1px 5px;color:#fff;background:#0b6e4f;margin-left:4px;vertical-align:1px}
+  .src-lang.es{background:#b26a00}
+  .src-lang.intl{background:#0b5cad}
+  .matrix{font-size:12.5px}
+  .matrix th{font-size:11.8px}
+  .matrix td{padding:8px 10px}
+  .small-note{font-size:12px;color:var(--muted)}
+  @media (max-width:820px){.why-grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <span class="eyebrow">Market Intelligence · Peru</span>
+    <h1>秘鲁金属网市场热度调研报告</h1>
+    <p class="sub">在“金属网（钢丝网）”大类中，哪个具体产品当前在秘鲁市场热度最高？当地同行有哪些？热卖产品的规格是什么？—— 基于联合国商品贸易数据（UN Comtrade / WITS）、6Wresearch 市场研究与秘鲁本地企业目录、零售在售 listing 的量化评估。</p>
+    <div class="hero-meta">
+      <span>报告日期：<b>2026年12月10日</b></span>
+      <span>数据窗口：<b>2020–2025 年（进口额/量）/ 2025 年全年为最新完整年度</b></span>
+      <span>引用来源：<b>英文公开资料为主，秘鲁本地一手资料为辅</b></span>
+      <span>口径：<b>HS 7314 钢丝网、格栅、网眼与围栏</b></span>
+    </div>
+    <div class="answer">
+      <span class="tag">核心结论</span>
+      <p><strong>链式围栏网（秘鲁当地称 malla olímpica / malla ciclónica，即勾花网、菱形网；镀锌款 HS 7314.41、PVC 浸塑款 HS 7314.42）</strong>是当前秘鲁金属网市场热度最高的具体产品：2025 年两类合计进口 <strong>891 万美元</strong>，占 HS 7314 全部进口的 <strong>43.0%</strong>；进口量 <strong>8,363 吨</strong>，占 <strong>53.1%</strong>。其中镀锌款（7314.41）以 <strong>527 万美元 / 4,663 吨</strong> 居单一海关编码第一，浸塑款（7314.42）以 <strong>365 万美元</strong> 居第二且增速最快之一。<strong>焊接网（malla electrosoldada，HS 7314.31/7314.39）</strong>以 457 万美元居第二梯队。</p>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+
+<nav class="toc">
+  <a href="#summary">结论速览</a>
+  <a href="#market">市场总览</a>
+  <a href="#method">产品范围与方法</a>
+  <a href="#ranking">热度榜单</a>
+  <a href="#why">深度解析</a>
+  <a href="#specs">热卖规格</a>
+  <a href="#peers">当地同行</a>
+  <a href="#action">进入建议</a>
+  <a href="#sources">数据来源</a>
+  <a href="#appendix">附录数据表</a>
+</nav>
+
+<div class="kpis">
+  <div class="kpi highlight">
+    <div class="k-label">热度最高的具体产品</div>
+    <div class="k-value">链式围栏网<br><small>malla olímpica / ciclónica（勾花网）</small></div>
+    <div class="k-note">HS 7314.41（镀锌）+ 7314.42（PVC 浸塑）</div>
+  </div>
+  <div class="kpi">
+    <div class="k-label">2025 年 HS 7314 进口额</div>
+    <div class="k-value">$2,074<small> 万美元</small></div>
+    <div class="k-note">同比 <span class="up">+12.6%</span>；2021 年以来最高</div>
+  </div>
+  <div class="kpi">
+    <div class="k-label">2025 年进口量</div>
+    <div class="k-value">1.58<small> 万吨</small></div>
+    <div class="k-note">同比 <span class="up">+36.6%</span>；历史最高，均价降至 $1,316/吨</div>
+  </div>
+  <div class="kpi">
+    <div class="k-label">链式围栏网进口占比</div>
+    <div class="k-value">43.0%<small>（额）/ 53.1%（量）</small></div>
+    <div class="k-note">中国占镀锌款进口额 60.4%，智利 27.2%</div>
+  </div>
+</div>
+
+<!-- ==================== 01 结论速览 ==================== -->
+<section id="summary">
+  <h2><span class="no">01</span>结论速览</h2>
+  <p class="lead">综合“进口规模、实物进口量、增长动能、下游景气”四个维度，本报告给出当前秘鲁金属网市场的产品热度排序，并解释为什么“链式围栏网”是热度最高的具体产品。</p>
+
+  <div class="card">
+    <h3 style="margin-top:0">一句话结论</h3>
+    <p><strong>镀锌及 PVC 浸塑链式围栏网（malla olímpica / malla ciclónica，即勾花网/菱形网）是秘鲁金属网市场中交易热度最高的单一产品。</strong>它同时具备三个条件：（1）<strong>进口规模第一</strong>——2025 年镀锌款（HS 7314.41）进口 527 万美元、浸塑款（7314.42）365 万美元，两类合计 891 万美元，占金属网类总进口的 43.0%，是第二名产品族（焊接网 457 万美元）的约 1.95 倍；（2）<strong>实物量第一</strong>——合计 8,363 吨，占全部进口量的 53.1%，其中镀锌款 4,663 吨居单一编码第一；（3）<strong>下游最景气</strong>——秘鲁 2025 年建筑业增长 6.7%、GDP 增长 3.4%，叠加 2025 年以来持续发酵的治安与敲诈危机，住宅周界、商铺与工地围挡需求同步上行，而链式围栏网正是住宅与周界安防的第一道物理屏障。</p>
+    <p style="margin-bottom:0">需要同时看到两面：链式围栏网是<strong>规模与存量的第一</strong>，但 2025 年其镀锌款进口额同比 <span class="down">-3.1%</span>（进口量仍 <span class="up">+11.6%</span>），说明<strong>单价在下行、以价换量</strong>；而<strong>焊接网</strong>（HS 7314.31 同比 <span class="up">+16.9%</span>、7314.39 同比 <span class="up">+14.7%</span>）与<strong>大网孔焊接网</strong>（7314.20 同比 <span class="up">+57.1%</span>）是增长动能更强的一档。因此更准确的表述是：<strong>链式围栏网是当前热度第一，焊接网是增长潜力第一。</strong></p>
+  </div>
+
+  <div class="grid-2">
+    <div class="card tight">
+      <h3 style="margin-top:0">三条关键证据</h3>
+      <ol style="margin-bottom:0">
+        <li><strong>进口数据：</strong>2025 年秘鲁 HS 7314 金属网进口 <strong>2,074 万美元 / 1.58 万吨</strong>，其中镀锌链式围栏网类（7314.41）<strong>527 万美元 / 4,663 吨</strong>，PVC 浸塑款（7314.42）<strong>365 万美元 / 3,701 吨</strong>，两者合计占进口额 43.0%、进口量 53.1%。<span class="source-ref">[1][2]</span></li>
+        <li><strong>增长动能：</strong>2024 年秘鲁安全围栏进口增长 51.03%（6Wresearch），与海关数据中 7314.41 由 2023 年 332 万美元升至 2024 年 543 万美元（+63.5%）相互印证；2025 年在高基数上继续保持 4,663 吨的历史最高进口量。<span class="source-ref">[3][2]</span></li>
+        <li><strong>下游驱动：</strong>2025 年秘鲁 GDP 增长 3.4%，建筑业以 6.7% 领涨；铜产量 276.98 万吨创历史新高、锌产量增长 18.6%；同时 2025 年 6 月以来国际媒体持续报道秘鲁敲诈勒索与治安危机，住宅、商铺与工地的周界围挡需求被进一步放大。<span class="source-ref">[4][5][6]</span></li>
+      </ol>
+    </div>
+    <div class="card tight">
+      <h3 style="margin-top:0">需要留意的两面性</h3>
+      <ul style="margin-bottom:0">
+        <li><strong>价格竞争加剧：</strong>2025 年金属网进口均价 <strong>$1,316/吨</strong>，较 2024 年的 $1,597/吨下降 <span class="down">17.6%</span>；镀锌链式网均价跌至约 $1,130/吨，进口量的增速（+36.6%）远高于进口额（+12.6%）。<span class="source-ref">[1][2]</span></li>
+        <li><strong>增长最快的是焊接网：</strong>镀锌电焊网（7314.31）同比 <span class="up">+16.9%</span>、非镀锌焊接网（7314.39）同比 <span class="up">+14.7%</span>、大网孔焊接网（7314.20）同比 <span class="up">+57.1%</span>，受建筑业（2025 年增长 6.7%）支撑。<span class="source-ref">[1][2][4]</span></li>
+        <li><strong>高价值小众产品：</strong>不锈钢编织网（7314.14）进口 97 万美元、同比 <span class="up">+4.3%</span>，单价高、属工业耗材（矿业筛分、过滤），不能与围栏网按同一口径比较；钢板网（7314.50）进口 138 万美元、同比 <span class="down">-4.3%</span>，且近一半来自西班牙，属建筑装饰/工业利基。<span class="source-ref">[1][2]</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== 02 市场总览 ==================== -->
+<section id="market">
+  <h2><span class="no">02</span>秘鲁金属网市场总览</h2>
+  <p class="lead">秘鲁是拉美中等规模、但进口依赖度较高的金属网市场：本地有 PRODAC（Bekaert 旗下）、Aceros Arequipa 等钢线及焊接网生产商，但围栏网成品仍大量依赖进口。2022–2023 年进口回落后，2024–2025 年连续反弹，2025 年进口量创历史新高。</p>
+
+  <div class="grid-2">
+    <div class="card tight">
+      <h3 style="margin-top:0">进口规模与结构</h3>
+      <ul>
+        <li>2025 年 HS 7314 进口 <strong>2,074 万美元</strong>、<strong>1.58 万吨</strong>，同比 <span class="up">+12.6%</span> / <span class="up">+36.6%</span>；进口量为有记录以来最高。<span class="source-ref">[1][2]</span></li>
+        <li>按产品族：<strong>链式围栏网（7314.41+7314.42）891 万美元（43.0%）</strong>；<strong>焊接网（7314.31+7314.39）457 万美元（22.0%）</strong>；其他涂层/编织网（7314.49+7314.19+7314.14+7314.12）456 万美元（22.0%）；钢板网（7314.50）138 万美元（6.6%）；大网孔焊接网（7314.20）133 万美元（6.4%）。<span class="source-ref">[1][2]</span></li>
+        <li>秘鲁本地生产以钢线、焊接钢筋网（malla electrosoldada，ASTM A497）为主，围栏网成品与浸塑网以进口为主，中国是最大来源国。<span class="source-ref">[7][8][9]</span></li>
+      </ul>
+    </div>
+    <div class="card tight">
+      <h3 style="margin-top:0">需求端景气</h3>
+      <ul>
+        <li><strong>经济与建筑：</strong>2025 年秘鲁 GDP 增长 <strong>3.4%</strong>，其中建筑业增长 <strong>6.7%</strong> 领涨，私人投资与公共工程执行加快；农业增长 4.8%。<span class="source-ref">[4]</span></li>
+        <li><strong>矿业：</strong>2025 年铜产量 <strong>276.98 万吨</strong>（+1.2%，历史最高）、锌 +18.6%、银 +7.1%；矿业扩产带动筛分、支护、石笼网与工地围挡需求。<span class="source-ref">[5]</span></li>
+        <li><strong>安防：</strong>2025 年秘鲁敲诈勒索与帮派暴力升级，利马及主要城市商户、住宅区加装周界围栏与金属网，安全围栏进口在 2024 年增长 51.03%。<span class="source-ref">[3][6]</span></li>
+        <li><strong>住房与基建：</strong>秘鲁住房缺口长期存在，社会住房与自建住房（autoconstrucción）是焊接网与围栏网的重要终端；2025 年公共投资执行加快亦支撑工地围挡需求。<span class="source-ref">[4][10]</span></li>
+      </ul>
+    </div>
+  </div>
+
+  <h3>贸易端：2022–2023 年回落后，2024–2025 年连续反弹</h3>
+  <p>联合国商品贸易数据库（UN Comtrade，经世界银行 WITS 查询）显示，秘鲁 HS 7314 进口在 2020 年疫情低谷（1,220 万美元）后，2021 年冲高至 <strong>2,172 万美元</strong>，2022–2023 年回落至 1,200–1,400 万美元区间；2024 年反弹至 <strong>1,842 万美元</strong>（+53.0%），2025 年进一步升至 <strong>2,074 万美元</strong>（+12.6%），进口量则连续两年创新高。<span class="source-ref">[1][2]</span></p>
+
+  <div class="card">
+    <h3 style="margin-top:0">秘鲁 HS 7314 金属网进口额（2020–2025，百万美元）</h3>
+    <div class="cols">
+      <div class="col"><div class="c-val">12.2</div><div class="c-bar" style="height:56.2%"></div><div class="c-year">2020</div></div>
+      <div class="col"><div class="c-val">21.7</div><div class="c-bar" style="height:100%"></div><div class="c-year">2021</div></div>
+      <div class="col"><div class="c-val">14.0</div><div class="c-bar" style="height:64.4%"></div><div class="c-year">2022</div></div>
+      <div class="col"><div class="c-val">12.0</div><div class="c-bar" style="height:55.4%"></div><div class="c-year">2023</div></div>
+      <div class="col"><div class="c-val">18.4</div><div class="c-bar" style="height:84.8%"></div><div class="c-year">2024</div></div>
+      <div class="col"><div class="c-val">20.7</div><div class="c-bar hot" style="height:95.4%"></div><div class="c-year">2025</div></div>
+    </div>
+    <p class="legend">数据来源：UN Comtrade（经 WITS 查询），HS 7314，进口额（CIF），2025 年为最新完整年度。<span class="source-ref">[1]</span></p>
+  </div>
+
+  <div class="note"><strong>口径提示：</strong>本报告中的“金属网”对应 HS 7314（钢丝布、格栅、网眼与围栏；钢板网），不含刺绳（HS 7313）、普通钢丝（HS 7217）与钢丝绳（HS 7312）。2022 年起秘鲁采用 HS2022 六位编码，其中 7314.41 同时覆盖镀锌链式围栏网、六角网、石笼网等“非焊接镀锌网类”，7314.42 为 PVC/塑料浸塑同类产品，均无法在海关层面进一步拆分为单一规格，这是本报告最主要的数据局限。</div>
+</section>
+
+<!-- ==================== 03 产品范围与方法 ==================== -->
+<section id="method">
+  <h2><span class="no">03</span>候选产品范围与“市场热度”评估方法</h2>
+  <p class="lead">“市场热度”没有统一官方指标。本报告采用可复核的四维加权模型：进口规模（35%）、实物进口量（25%）、同比增速（15%）、下游景气（25%），数据优先使用英文公开来源。</p>
+
+  <h3>候选产品与海关编码映射</h3>
+  <div class="table-wrap">
+    <table class="matrix">
+      <thead>
+        <tr><th>具体产品（中文 / 西语 / 英文）</th><th>HS 编码</th><th>海关描述（英文原文）</th><th>主要用途</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><strong>镀锌链式围栏网</strong>（malla olímpica / ciclónica / chain-link fence）</td><td>7314.41</td><td>Grill, netting and fencing, iron or steel, plated or coated with zinc</td><td>住宅与周界安防围栏、农业围栏</td></tr>
+        <tr><td><strong>PVC 浸塑链式围栏网</strong>（malla olímpica plastificada）</td><td>7314.42</td><td>Grill, netting and fencing, iron or steel, coated with plastics</td><td>住宅、园林、操场、市政围栏</td></tr>
+        <tr><td><strong>六角网</strong>（malla gallinera / hexagonal wire netting）</td><td>7314.41 / 7314.49</td><td>按涂层归入相应编码（镀锌/其它涂层）</td><td>禽舍、农业、防护网</td></tr>
+        <tr><td><strong>石笼网</strong>（gavión / gabion）</td><td>7314.41 / 7314.42</td><td>按涂层归入相应编码</td><td>挡土墙、河道与边坡治理、矿业</td></tr>
+        <tr><td><strong>镀锌电焊网</strong>（malla electrosoldada galvanizada）</td><td>7314.31</td><td>Grill, netting and fencing, welded at the intersection, plated or coated with zinc</td><td>建筑、围栏网板、防护</td></tr>
+        <tr><td><strong>非镀锌 / 黑丝焊接网</strong>（malla electrosoldada）</td><td>7314.39</td><td>Grill, netting and fencing, welded at the intersection, not galvanized</td><td>混凝土配筋、围栏网板、货架</td></tr>
+        <tr><td><strong>大网孔焊接网 / 钢筋焊接网</strong></td><td>7314.20</td><td>Welded mesh, wire cross-section ≥3 mm, mesh size ≥100 cm²</td><td>混凝土楼板与构件配筋</td></tr>
+        <tr><td><strong>钢板网</strong>（metal expandido / expanded metal）</td><td>7314.50</td><td>Expanded metal, iron or steel</td><td>吊顶、平台、机械防护、建筑装饰</td></tr>
+        <tr><td><strong>不锈钢编织网</strong>（malla de acero inoxidable）</td><td>7314.14</td><td>Other woven cloth, of stainless steel</td><td>过滤、筛分、矿业筛网</td></tr>
+        <tr><td><strong>普通编织网</strong></td><td>7314.19</td><td>Other woven wire cloth, not stainless</td><td>筛分、过滤、防护</td></tr>
+        <tr><td><strong>其它涂层网 / 窗纱类</strong></td><td>7314.49</td><td>Netting coated other than zinc or plastic</td><td>精细过滤、窗纱、农业防护</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="legend">海关描述来源：HS2022 协调制度及 UN Comtrade 编码说明；西语产品名为秘鲁市场习惯叫法。<span class="source-ref">[1][2]</span></p>
+
+  <h3>热度指数计算方法</h3>
+  <div class="card tight">
+    <p style="margin-bottom:8px"><strong>热度指数 = 0.35 × 进口规模分 + 0.25 × 实物量分 + 0.15 × 增速分 + 0.25 × 下游景气分</strong>，各项先做 0–1 归一化（进口规模与实物量取对数归一化，避免极端值主导）。</p>
+    <ul style="margin-bottom:0">
+      <li><strong>进口规模分 / 实物量分：</strong>2025 年 HS 六位编码进口额（CIF）及净重吨数（UN Comtrade）。<span class="source-ref">[1][2]</span></li>
+      <li><strong>增速分：</strong>2025 年进口额同比 2024 年，-10.1% 至 +118.8% 做最小–最大归一化。<span class="source-ref">[1][2]</span></li>
+      <li><strong>下游景气分：</strong>按产品对应下游给出 2.5–5.0 的分析师评分（链式围栏网 5.0；焊接网 4.0–4.2；编织/过滤网 3.2–3.5；钢板网 3.2；环带等利基 2.5），再归一化；下游判断参考 6Wresearch 与秘鲁宏观经济数据。<span class="source-ref">[3][4][5]</span></li>
+      <li><strong>权重依据：</strong>“热度”首先看真实交易体量，故规模与实物量合计 60%；增速代表动能、下游景气代表可持续性。</li>
+      <li><strong>数据局限：</strong>2025 年为秘鲁海关年度汇总最新完整年度；进口数据不包含秘鲁本地生产（PRODAC、Aceros Arequipa 等）；7314.41/42 编码为产品族，链式围栏网是其中占比最大的具体产品，但六角网、石笼网亦计入同码。</li>
+    </ul>
+  </div>
+</section>
+<!-- ==================== 04 热度榜单 ==================== -->
+<section id="ranking">
+  <h2><span class="no">04</span>热度榜单：链式围栏网居首</h2>
+  <p class="lead">按上述四维模型计算，链式围栏网产品族（HS 7314.41 镀锌款 + 7314.42 浸塑款）以 89 分明显领先；第二梯队为焊接网（63 分），其后是其它涂层/编织网（48 分）、大网孔焊接网（30 分）与钢板网（10 分）。</p>
+
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th style="width:44px">排名</th><th>产品族</th><th>HS 编码</th>
+          <th class="num">2025 进口额</th><th class="num">2025 进口量</th><th class="num">同比</th><th class="num">均价</th>
+          <th style="width:190px">综合热度</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><span class="rank first">1</span></td>
+          <td><strong>链式围栏网（镀锌 + PVC 浸塑）</strong><br><span style="color:#6b7a90;font-size:12px">malla olímpica / ciclónica（勾花网）</span></td>
+          <td>7314.41<br>7314.42</td>
+          <td class="num"><strong>$8.91M</strong></td>
+          <td class="num"><strong>8,363 t</strong></td>
+          <td class="num up">+11.7%</td>
+          <td class="num">$1,066/t</td>
+          <td><div class="bar-track"><div class="bar-fill gold" style="width:89%"></div></div><span style="font-size:11.5px;color:#8a5a00;font-weight:700">89 / 100</span></td>
+        </tr>
+        <tr>
+          <td><span class="rank">2</span></td>
+          <td><strong>焊接网（镀锌 + 非镀锌）</strong><br><span style="color:#6b7a90;font-size:12px">malla electrosoldada</span></td>
+          <td>7314.31<br>7314.39</td>
+          <td class="num">$4.57M</td>
+          <td class="num">3,896 t</td>
+          <td class="num up">+15.5%</td>
+          <td class="num">$1,172/t</td>
+          <td><div class="bar-track"><div class="bar-fill" style="width:63%"></div></div><span style="font-size:11.5px;color:#3d4f6b;font-weight:700">63 / 100</span></td>
+        </tr>
+        <tr>
+          <td><span class="rank">3</span></td>
+          <td><strong>其它涂层 / 编织网</strong><br><span style="color:#6b7a90;font-size:12px">mallas hexagonales, tejidas e industriales</span></td>
+          <td>7314.49<br>7314.19<br>7314.14<br>7314.12</td>
+          <td class="num">$4.56M</td>
+          <td class="num">2,302 t</td>
+          <td class="num up">+8.6%</td>
+          <td class="num">$1,980/t</td>
+          <td><div class="bar-track"><div class="bar-fill" style="width:48%"></div></div><span style="font-size:11.5px;color:#3d4f6b;font-weight:700">48 / 100</span></td>
+        </tr>
+        <tr>
+          <td><span class="rank">4</span></td>
+          <td><strong>大网孔 / 重型焊接网</strong><br><span style="color:#6b7a90;font-size:12px">welded mesh ≥3 mm / refuerzo</span></td>
+          <td>7314.20</td>
+          <td class="num">$1.33M</td>
+          <td class="num">525 t</td>
+          <td class="num up">+57.1%</td>
+          <td class="num">$2,530/t</td>
+          <td><div class="bar-track"><div class="bar-fill" style="width:30%"></div></div><span style="font-size:11.5px;color:#3d4f6b;font-weight:700">30 / 100</span></td>
+        </tr>
+        <tr>
+          <td><span class="rank">5</span></td>
+          <td><strong>钢板网</strong><br><span style="color:#6b7a90;font-size:12px">metal expandido / expanded metal</span></td>
+          <td>7314.50</td>
+          <td class="num">$1.38M</td>
+          <td class="num">671 t</td>
+          <td class="num down">-4.3%</td>
+          <td class="num">$2,053/t</td>
+          <td><div class="bar-track"><div class="bar-fill" style="width:10%"></div></div><span style="font-size:11.5px;color:#3d4f6b;font-weight:700">10 / 100</span></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="legend">数据来源：UN Comtrade 2025 年秘鲁进口（CIF 金额、净重）；热度指数为本报告四维模型计算值。产品族按“物理产品”聚合，与附录的 HS 六位编码逐项数据一致。<span class="source-ref">[1][2]</span></p>
+
+  <h3>六位编码明细：链式围栏网两个编码包揽前二</h3>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr><th style="width:40px">#</th><th>HS 编码与产品</th><th class="num">2025 进口额</th><th class="num">占比</th><th class="num">进口量</th><th class="num">同比</th><th class="num">均价</th><th class="num">热度</th></tr>
+      </thead>
+      <tbody>
+        <tr style="background:#fff8e6"><td><strong>1</strong></td><td><strong>7314.42</strong> PVC 浸塑网类（malla plastificada）</td><td class="num">$3.65M</td><td class="num">17.6%</td><td class="num">3,701 t</td><td class="num up">+43.0%</td><td class="num">$985/t</td><td class="num"><strong>87</strong></td></tr>
+        <tr style="background:#fff8e6"><td><strong>2</strong></td><td><strong>7314.41</strong> 镀锌网类（malla galvanizada）</td><td class="num">$5.27M</td><td class="num">25.4%</td><td class="num">4,663 t</td><td class="num down">-3.1%</td><td class="num">$1,130/t</td><td class="num"><strong>86</strong></td></tr>
+        <tr><td>3</td><td>7314.39 非镀锌焊接网</td><td class="num">$2.77M</td><td class="num">13.4%</td><td class="num">2,267 t</td><td class="num up">+14.7%</td><td class="num">$1,222/t</td><td class="num">71</td></tr>
+        <tr><td>4</td><td>7314.31 镀锌电焊网</td><td class="num">$1.80M</td><td class="num">8.7%</td><td class="num">1,629 t</td><td class="num up">+16.9%</td><td class="num">$1,102/t</td><td class="num">65</td></tr>
+        <tr><td>5</td><td>7314.20 大网孔焊接网</td><td class="num">$1.33M</td><td class="num">6.4%</td><td class="num">525 t</td><td class="num up">+57.1%</td><td class="num">$2,530/t</td><td class="num">61</td></tr>
+        <tr><td>6</td><td>7314.49 其它涂层网</td><td class="num">$2.41M</td><td class="num">11.6%</td><td class="num">1,599 t</td><td class="num down">-7.8%</td><td class="num">$1,509/t</td><td class="num">58</td></tr>
+        <tr><td>7</td><td>7314.19 普通编织网</td><td class="num">$1.00M</td><td class="num">4.8%</td><td class="num">460 t</td><td class="num up">+118.8%</td><td class="num">$2,181/t</td><td class="num">56</td></tr>
+        <tr><td>8</td><td>7314.50 钢板网</td><td class="num">$1.38M</td><td class="num">6.6%</td><td class="num">671 t</td><td class="num down">-4.3%</td><td class="num">$2,053/t</td><td class="num">47</td></tr>
+        <tr><td>9</td><td>7314.14 不锈钢编织网</td><td class="num">$0.97M</td><td class="num">4.7%</td><td class="num">237 t</td><td class="num up">+4.3%</td><td class="num">$4,104/t</td><td class="num">43</td></tr>
+        <tr><td>10</td><td>7314.12 不锈钢环带</td><td class="num">$0.17M</td><td class="num">0.8%</td><td class="num">6 t</td><td class="num down">-10.1%</td><td class="num">$26,825/t</td><td class="num">—</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="legend">7314.41 与 7314.42 是同一物理产品（链式围栏网）的镀锌款与 PVC 浸塑款，故在“产品族”口径合并为第 1 名；在六位编码口径下浸塑款因增速更快而热度分值略高。7314.12 为工业环带利基，不参与排名。</p>
+
+  <div class="grid-2">
+    <div class="card tight">
+      <h3 style="margin-top:0">进口额对比（2025，百万美元）</h3>
+      <div class="barchart">
+        <div class="bar-row hot"><div class="b-label">7314.41 镀锌网类<small>链式围栏网、六角网、石笼网</small></div><div class="bar-track"><div class="bar-fill gold" style="width:100%"></div></div><div class="b-val">$5.27M</div></div>
+        <div class="bar-row hot"><div class="b-label">7314.42 PVC 浸塑网类<small>malla plastificada</small></div><div class="bar-track"><div class="bar-fill gold" style="width:69.2%"></div></div><div class="b-val">$3.65M</div></div>
+        <div class="bar-row"><div class="b-label">7314.39 非镀锌焊接网<small>welded, not galvanized</small></div><div class="bar-track"><div class="bar-fill" style="width:52.6%"></div></div><div class="b-val">$2.77M</div></div>
+        <div class="bar-row"><div class="b-label">7314.49 其它涂层网<small>coated other</small></div><div class="bar-track"><div class="bar-fill" style="width:45.8%"></div></div><div class="b-val">$2.41M</div></div>
+        <div class="bar-row"><div class="b-label">7314.31 镀锌电焊网<small>welded, zinc coated</small></div><div class="bar-track"><div class="bar-fill" style="width:34.1%"></div></div><div class="b-val">$1.80M</div></div>
+        <div class="bar-row"><div class="b-label">7314.50 钢板网<small>expanded metal</small></div><div class="bar-track"><div class="bar-fill" style="width:26.1%"></div></div><div class="b-val">$1.38M</div></div>
+        <div class="bar-row"><div class="b-label">7314.20 大网孔焊接网<small>heavy welded</small></div><div class="bar-track"><div class="bar-fill" style="width:25.2%"></div></div><div class="b-val">$1.33M</div></div>
+      </div>
+      <p class="legend">数据来源：UN Comtrade，2025 年。<span class="source-ref">[1]</span></p>
+    </div>
+    <div class="card tight">
+      <h3 style="margin-top:0">进口量对比（2025，吨）</h3>
+      <div class="barchart">
+        <div class="bar-row hot"><div class="b-label">7314.41 镀锌网类</div><div class="bar-track"><div class="bar-fill gold" style="width:100%"></div></div><div class="b-val">4,663 t</div></div>
+        <div class="bar-row hot"><div class="b-label">7314.42 PVC 浸塑网类</div><div class="bar-track"><div class="bar-fill gold" style="width:79.4%"></div></div><div class="b-val">3,701 t</div></div>
+        <div class="bar-row"><div class="b-label">7314.39 非镀锌焊接网</div><div class="bar-track"><div class="bar-fill" style="width:48.6%"></div></div><div class="b-val">2,267 t</div></div>
+        <div class="bar-row"><div class="b-label">7314.31 镀锌电焊网</div><div class="bar-track"><div class="bar-fill" style="width:34.9%"></div></div><div class="b-val">1,629 t</div></div>
+        <div class="bar-row"><div class="b-label">7314.49 其它涂层网</div><div class="bar-track"><div class="bar-fill" style="width:34.3%"></div></div><div class="b-val">1,599 t</div></div>
+        <div class="bar-row"><div class="b-label">7314.50 钢板网</div><div class="bar-track"><div class="bar-fill" style="width:14.4%"></div></div><div class="b-val">671 t</div></div>
+        <div class="bar-row"><div class="b-label">7314.20 大网孔焊接网</div><div class="bar-track"><div class="bar-fill" style="width:11.3%"></div></div><div class="b-val">525 t</div></div>
+      </div>
+      <p class="legend">数据来源：UN Comtrade，2025 年净重。<span class="source-ref">[1]</span></p>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== 05 深度解析 ==================== -->
+<section id="why">
+  <h2><span class="no">05</span>为什么是链式围栏网</h2>
+  <p class="lead">链式围栏网在秘鲁的领先不是单一因素，而是“交易体量、价格带、下游刚需、供给格局”四点共同作用的结果。</p>
+
+  <div class="card tight">
+    <h3 style="margin-top:0">1）规模与实物量双第一，且 2024 年出现跳升 <span class="h3-tag">数据</span></h3>
+    <p>2025 年链式围栏网两类合计进口 891 万美元、8,363 吨，占 HS 7314 进口额的 43.0%、进口量的 53.1%，是第二产品族焊接网（457 万美元）的约 1.95 倍。更关键的是其跳升发生在 2024 年：镀锌款 7314.41 从 2023 年 332 万美元升至 2024 年 <strong>543 万美元（+63.5%）</strong>，PVC 浸塑款也从 211 万美元升至 2024 年约 <strong>255 万美元</strong>，与 6Wresearch 记录的“秘鲁安全围栏进口 2023→2024 年增长 51.03%”方向一致。<span class="source-ref">[1][3]</span></p>
+  </div>
+
+  <div class="grid-2" style="margin-top:16px">
+    <div class="card tight">
+      <h3 style="margin-top:0">2）价格带亲民，是“刚需型”走量产品 <span class="h3-tag">价格</span></h3>
+      <ul style="margin-bottom:0">
+        <li>链式围栏网族进口均价仅 <strong>$1,066/吨</strong>，镀锌款 $1,130/吨、浸塑款 $985/吨，全部 HS 7314 十个编码中最低——这意味着单位价值低、以吨位走量，是典型的“消耗型安防建材”。<span class="source-ref">[1]</span></li>
+        <li>零售端：Prodac（Bekaert 旗下）2"×2" 网孔、10 m×2 m 一卷的 malla olímpica 在 Promart 售价 <strong>PEN 325</strong>（约 20 m²，折合 PEN 16.3/m²）；1/2" 网孔的 malla cuadrada 仅 <strong>PEN 6.5/延米</strong>（90 cm 高）。<span class="source-ref">[11]</span></li>
+        <li>对比：钢板网（$2,053/吨）、大网孔焊接网（$2,530/吨）、不锈钢编织网（$4,104/吨）单价更高但体量小，属工程/工业采购，不是大众走量品类。<span class="source-ref">[1]</span></li>
+      </ul>
+    </div>
+    <div class="card tight">
+      <h3 style="margin-top:0">3）下游“安防 + 建筑 + 农业 + 矿业”四轮驱动 <span class="h3-tag">需求</span></h3>
+      <ul style="margin-bottom:0">
+        <li><strong>安防：</strong>2025 年秘鲁敲诈勒索与帮派暴力升级（纽约时报 2025 年 6 月专题、路透社 2025 年 10 月报道），住宅区、商铺、仓库和工地普遍加装周界围栏与金属网，链式围栏网是成本最低的第一道屏障。<span class="source-ref">[6][12]</span></li>
+        <li><strong>建筑：</strong>2025 年建筑业增长 6.7%，住宅、商业与公共工程同步回暖；焊接网用于混凝土配筋，链式网用于工地围挡与临时围栏。<span class="source-ref">[4]</span></li>
+        <li><strong>农业：</strong>农业 2025 年增长 4.8%，家禽/牲畜围栏与果园防护是六角网、链式网的传统需求；秘鲁零售端 malla hexagonal 3/4" 仅 PEN 4.9/延米，属高频复购品。<span class="source-ref">[4][11]</span></li>
+        <li><strong>矿业：</strong>2025 年铜产量 276.98 万吨创历史新高，矿区围栏、石笼网与筛网需求稳定；石笼网（gavión）与链式网共享 7314.41/7314.42 编码，是工程类订单的重要补充。<span class="source-ref">[5]</span></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="card tight" style="margin-top:16px">
+    <h3 style="margin-top:0">4）供给格局：中国已是链式围栏网第一大来源，但并非高枕无忧 <span class="h3-tag">竞争</span></h3>
+    <p>2025 年镀锌链式围栏网（7314.41）进口中，<strong>中国占 60.4%</strong>（318 万美元）、智利占 27.2%（143 万美元）、瑞士 8.0%、墨西哥 3.2%；PVC 浸塑款（7314.42）中国占比更高，达 <strong>81.2%</strong>（296 万美元）。这说明：<strong>中国供应商已经在秘鲁链式围栏网市场占据主导地位</strong>，但智利凭地理与关税优势在镀锌款上守住约四分之一份额，是价格与交期的主要竞争者。<span class="source-ref">[1][2]</span></p>
+    <p style="margin-bottom:0">同时，进口均价 2025 年同比下降 17.6%，反映中国供应商之间的价格竞争已经相当激烈；单纯拼低价的进入策略边际收益有限，差异化规格（如高锌层、厚 PVC、特定卷长）、稳定交期与本地库存合作更可能形成优势。</p>
+  </div>
+
+  <div class="note"><strong>两面性提示：</strong>按热度模型，焊接网（7314.31+7314.39）以 63 分居第二，2025 年同比 +15.5%，且 7314.20 大网孔焊接网同比 +57.1%，是增长最快的产品族；如果秘鲁建筑业（尤其住宅与公共工程）继续以 6% 以上速度扩张，焊接网的热度可能在 1–2 年内逼近链式围栏网。建议在主打链式围栏网的同时，把焊接网作为第二增长曲线布局。</div>
+</section>
+
+<!-- ==================== 06 热卖规格 ==================== -->
+<section id="specs">
+  <h2><span class="no">06</span>热卖产品的具体规格</h2>
+  <p class="lead">以下规格来自秘鲁本地制造商产品目录（ADHARA、PRODAC）、零售在售 listing（Promart / Prodac）与海关进口记录的综合归纳。价格以秘鲁索尔（PEN）标注，为 2026 年 12 月检索到的零售价，仅作量级参考。</p>
+
+  <h3>6.1 链式围栏网（malla olímpica / ciclónica）—— 最热卖品类</h3>
+  <div class="table-wrap">
+    <table class="matrix">
+      <thead>
+        <tr><th>规格维度</th><th>秘鲁市场常见/热卖取值</th><th>说明与证据</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><strong>网孔（cocada）</strong></td><td><span class="spec-tag">2"×2"（50×50 mm）</span><span class="spec-tag">1.5"×1.5"</span><span class="spec-tag">1"×1"</span><span class="spec-tag">2.5"×2.5"</span></td><td>住宅/周界以 2"×2" 最普遍；1"×1" 用于宠物/儿童防护；2.5" 用于大范围农业。ADHARA 本地目录主推“cocada 2×2″”；Prodac 零售款型号 “50x50”。<span class="source-ref">[9][11]</span></td></tr>
+        <tr><td><strong>丝径 / 线号</strong></td><td><span class="spec-tag">N°10（≈3.25 mm）</span><span class="spec-tag">N°12（≈2.64 mm）</span><span class="spec-tag">N°14（≈2.03 mm）</span></td><td>秘鲁沿用 BWG 线号（N°10/12/14）。2" 网孔 + N°12 是零售主力，N°10 用于加强型周界，N°14 用于轻型/家禽。<span class="source-ref">[9][13]</span></td></tr>
+        <tr><td><strong>高度</strong></td><td><span class="spec-tag">1.2 m</span><span class="spec-tag">1.5 m</span><span class="spec-tag">1.8 m</span><span class="spec-tag">2.0 m</span></td><td>住宅围墙常用 1.5–2.0 m；农业/果园 1.2–1.5 m。零售卷材以 2 m 高为主。<span class="source-ref">[9][13][11]</span></td></tr>
+        <tr><td><strong>卷长</strong></td><td><span class="spec-tag">2 m × 20 m</span><span class="spec-tag">1.5 m × 20 m</span><span class="spec-tag">1.2 m × 10 m</span></td><td>20 m 卷是标准包装；小卷 10 m 面向 DIY 零售。<span class="source-ref">[9][13][11]</span></td></tr>
+        <tr><td><strong>表面处理</strong></td><td><span class="spec-tag">热镀锌 40–240 g/m²</span><span class="spec-tag">PVC 浸塑 0.3–0.5 mm</span></td><td>镀锌款为默认款；PVC 浸塑以绿色（verde）最畅销，黑色/灰色次之，兼具美观与防锈，溢价约 10–20%。<span class="source-ref">[9][13]</span></td></tr>
+        <tr><td><strong>配件</strong></td><td><span class="spec-tag">立柱（tubo galvanizado 2"）</span><span class="spec-tag">拉紧杆/抱箍</span><span class="spec-tag">刺绳/蛇腹网</span></td><td>围栏工程按“网 + 柱 + 配件”整套报价；刺绳（alambre de púas）与蛇腹网（concertina）是常见加装项。<span class="source-ref">[11]</span></td></tr>
+        <tr><td><strong>零售价格带</strong></td><td><span class="spec-tag">≈PEN 16/m²（2"×2"、2 m 高）</span><span class="spec-tag">PEN 325/卷（10 m×2 m）</span></td><td>Prodac malla olímpica 50×50、10×2 m 卷：PEN 325；按 20 m² 计约 PEN 16.3/m²（约 US$4.3/m²）。<span class="source-ref">[11]</span></td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h3>6.2 焊接网（malla electrosoldada / malla cuadrada）</h3>
+  <div class="table-wrap">
+    <table class="matrix">
+      <thead>
+        <tr><th>规格维度</th><th>热卖取值</th><th>说明与证据</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><strong>网孔</strong></td><td><span class="spec-tag">1/2"（12.7 mm）</span><span class="spec-tag">3/4"</span><span class="spec-tag">1"</span><span class="spec-tag">1/4"</span><span class="spec-tag">5×10 / 10×10 cm（工程网）</span></td><td>零售五金以 1/2"–1" 方形网为主；工程用焊接钢筋网（malla electrosoldada）网孔 10×10、15×15、20×20 cm，符合 ASTM A497 类标准。<span class="source-ref">[11][9]</span></td></tr>
+        <tr><td><strong>丝径</strong></td><td><span class="spec-tag">1.5–4.0 mm</span></td><td>轻型网 1.5–2.5 mm；工程配筋网 3.0–4.0 mm（与 HS 7314.20 ≥3 mm 口径对应）。<span class="source-ref">[11][9]</span></td></tr>
+        <tr><td><strong>幅面</strong></td><td><span class="spec-tag">90 cm 高 × 按米裁切</span><span class="spec-tag">1.0×15 m / 1.5×20 m / 2×20 m 卷</span></td><td>零售以 90 cm 高、按延米销售为主；工程卷材 15–20 m。<span class="source-ref">[11]</span></td></tr>
+        <tr><td><strong>表面</strong></td><td><span class="spec-tag">镀锌（galvanizado）</span><span class="spec-tag">PVC 浸塑</span><span class="spec-tag">黑丝（sin galvanizar）</span></td><td>镀锌款（7314.31）2025 年进口 1,629 吨、同比 +16.9%；非镀锌（7314.39）2,267 吨、同比 +14.7%，多用于混凝土配筋。<span class="source-ref">[1]</span></td></tr>
+        <tr><td><strong>零售价格带</strong></td><td><span class="spec-tag">PEN 5.9–8.9/延米（90 cm 高）</span><span class="spec-tag">PVC 款 PEN 8.2–9.9/延米</span></td><td>Prodac 方形镀锌网：1/4" PEN 8.9、1/2" PEN 6.5、3/4" PEN 5.9、1" PEN 6.9（90 cm 高，按米）；PVC 浸塑款略贵。<span class="source-ref">[11]</span></td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h3>6.3 六角网 / 石笼网 / 钢板网 / 不锈钢网</h3>
+  <div class="table-wrap">
+    <table class="matrix">
+      <thead>
+        <tr><th>产品</th><th>热卖规格</th><th>价格/进口信号</th><th>主要用途</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><strong>六角网</strong><br><span style="color:#6b7a90;font-size:11.5px">malla hexagonal / gallinera</span></td><td><span class="spec-tag">3/4" 网孔</span><span class="spec-tag">1"–1.5"</span><span class="spec-tag">0.6–1.0 mm 丝径</span><span class="spec-tag">90 cm × 按米</span></td><td>零售 PEN 4.9/延米（3/4"，90 cm 高）；归入 7314.41/7314.49</td><td>禽舍、农业防护、园艺</td></tr>
+        <tr><td><strong>石笼网</strong><br><span style="color:#6b7a90;font-size:11.5px">gavión</span></td><td><span class="spec-tag">60×80 / 80×100 mm 网孔</span><span class="spec-tag">3.4 mm 丝径（PVC）</span><span class="spec-tag">5×1×1 m / 5×1×0.3 m 箱型</span></td><td>工程采购为主；ADHARA、Maccaferri 秘鲁均供“caja de gavión”；Fabricación de Mallas 将其标注为“Más vendido”<span class="source-ref">[9][13][14]</span></td><td>挡土墙、河道/边坡治理、矿业</td></tr>
+        <tr><td><strong>钢板网</strong><br><span style="color:#6b7a90;font-size:11.5px">metal expandido</span></td><td><span class="spec-tag">网孔 10×20–30×60 mm</span><span class="spec-tag">板厚 1.5–6 mm</span><span class="spec-tag">1×2 m 板</span></td><td>2025 年进口 138 万美元，西班牙占 52.8%；均价 $2,053/吨</td><td>吊顶、平台、机械防护、建筑装饰</td></tr>
+        <tr><td><strong>不锈钢编织网</strong><br><span style="color:#6b7a90;font-size:11.5px">malla de acero inoxidable</span></td><td><span class="spec-tag">AISI 304/316</span><span class="spec-tag">0.5–2.0 mm 丝径</span><span class="spec-tag">1–50 mm 网孔</span><span class="spec-tag">1×30 m 卷</span></td><td>2025 年进口 97 万美元，均价 $4,104/吨；矿业筛分/过滤为主</td><td>矿业筛网、过滤、食品工业</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="card tight">
+    <h3 style="margin-top:0">给出口方的“秘鲁推荐报价规格单”（建议）</h3>
+    <ul style="margin-bottom:0">
+      <li><strong>走量款：</strong>链式围栏网 2"×2"、N°12 丝径、热镀锌 60–120 g/m²、高 1.8 m、卷长 20 m —— 对标秘鲁零售/工程主流需求，目标到岸价 ≤ $1,100/吨。</li>
+      <li><strong>溢价款：</strong>PVC 浸塑链式网 2"×2"、绿色/黑色、PVC 0.4 mm、高 1.8–2.0 m、卷长 20 m —— 中国供应商已占浸塑网 81% 份额，可主推颜色定制与抗 UV 配方。</li>
+      <li><strong>第二增长曲线：</strong>镀锌电焊网 1/2"–1" 方形、90 cm 宽、2.0–2.5 mm 丝径、按米/卷供货，配套当地五金零售渠道。</li>
+      <li><strong>工程款：</strong>焊接钢筋网 ASTM A497 网孔 10×10/15×15 cm、丝径 3.0–4.0 mm；石笼网 2×1×1 m、80×100 mm 网孔、2.7–3.0 mm 丝径，面向矿业与河道治理项目。</li>
+      <li><strong>包装与标识：</strong>公制标注（m、mm、N°线号）、西班牙语标签与安装说明、卷材防潮包装；报价建议 FOB 与 CIF Callao 双口径。</li>
+    </ul>
+  </div>
+</section>
+<!-- ==================== 07 当地同行 ==================== -->
+<section id="peers">
+  <h2><span class="no">07</span>秘鲁当地同行：谁在制造、谁在进口、谁在卖</h2>
+  <p class="lead">秘鲁金属网市场呈“三层结构”：本地制造与品牌商（PRODAC Bekaert、Aceros Arequipa、ADHARA、Fabricación de Mallas）、进口商/区域分销商（大量中小贸易商）、以及全国性五金建材零售连锁（Promart、Sodimac、Maestro）。对中国出口方而言，真正的“同行”既包括本地制造商，也包括从中国采购的进口商。</p>
+
+  <div class="table-wrap">
+    <table class="company-table">
+      <thead>
+        <tr><th>公司</th><th>类型</th><th>地点</th><th>相关产品线</th><th>渠道 / 规模证据</th><th>来源</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><span class="cn">PRODAC Bekaert</span><span class="en">Prodac S.A.（Bekaert 集团）</span></td>
+          <td><span class="role-tag role-mfg">制造 + 品牌</span></td>
+          <td>Callao（Néstor Gambetta 6429）</td>
+          <td>malla olímpica 镀锌/浸塑、malla cuadrada、malla electrosoldada、alambres、concertina、púas</td>
+          <td>隶属全球钢线巨头 Bekaert；秘鲁金属机械行业首家 OEA（出口商认证）企业；通过 Promart 等全国零售渠道销售</td>
+          <td class="small-note">[8][11]</td>
+        </tr>
+        <tr>
+          <td><span class="cn">Corporación ADHARA</span><span class="en">Fabricación e importación de mallas</span></td>
+          <td><span class="role-tag role-mfg">制造 + 进口</span></td>
+          <td>Lima</td>
+          <td>malla olímpica/ciclónica（N°10、2×2″、2×20 m）、malla electrosoldada、zaranda、gavión、alambre púas、cerco eléctrico</td>
+          <td>自有品牌“ADHARA”；官网按“Mallas / Gaviones / Concertinas / Alambres”组织产品线，全国配送，兼营安防与建材</td>
+          <td class="small-note">[9]</td>
+        </tr>
+        <tr>
+          <td><span class="cn">Fabricación de Mallas</span><span class="en">Import &amp; Fabricación de Mallas</span></td>
+          <td><span class="role-tag role-mfg">制造 + 进口</span></td>
+          <td>秘鲁（全国配送）</td>
+          <td>malla olímpica 镀锌 #12（2″×2″，1.5×20 m / 2×20 m）、浸塑 2″×2″、electrosoldada、malla ganadera、gaviones、concertina 18″/24″</td>
+          <td>“Fabricación directa, precios competitivos y entrega rápida”；官网多款产品标注“Más vendido（最畅销）”，是研究热卖规格的直接样本</td>
+          <td class="small-note">[13]</td>
+        </tr>
+        <tr>
+          <td><span class="cn">Aceros Arequipa</span><span class="en">Corporación Aceros Arequipa S.A.</span></td>
+          <td><span class="role-tag role-mfg">钢厂 / 工程</span></td>
+          <td>Arequipa、Lima、Pisco</td>
+          <td>malla electrosoldada ASTM A497（丝径 4–8 mm、标准板 2.4×6 m、网孔 100–400 mm）、钢筋、线材</td>
+          <td>秘鲁主要钢铁生产企业；焊接钢筋网面向建筑、市政与工程渠道，是工程类焊接网的本地供应主力</td>
+          <td class="small-note">[7]</td>
+        </tr>
+        <tr>
+          <td><span class="cn">Maccaferri Perú</span><span class="en">Maccaferri（跨国工程材料集团）</span></td>
+          <td><span class="role-tag role-proj">工程方案商</span></td>
+          <td>Lima</td>
+          <td>双绞合网、石笼（gavión）、边坡/河道治理、加筋土结构</td>
+          <td>面向矿业、水利与基建项目提供“材料 + 设计”方案，是石笼网/工程网的高端竞争者</td>
+          <td class="small-note">[14]</td>
+        </tr>
+        <tr>
+          <td><span class="cn">Promart</span><span class="en">Promart Homecenter（零售连锁）</span></td>
+          <td><span class="role-tag role-retail">零售渠道</span></td>
+          <td>全国门店 + 电商</td>
+          <td>Prodac 等品牌的 malla olímpica、malla cuadrada、malla hexagonal、alambre de púas、concertina</td>
+          <td>本次检索样本中仅“malla/soldada/cerco”相关在售 SKU 即超过 150 个；按延米/卷零售，是观察终端价格与规格的窗口</td>
+          <td class="small-note">[11]</td>
+        </tr>
+        <tr>
+          <td><span class="cn">Sodimac / Maestro</span><span class="en">Falabella 系建材连锁</span></td>
+          <td><span class="role-tag role-retail">零售渠道</span></td>
+          <td>全国门店 + 电商</td>
+          <td>围栏网、焊接网、刺绳及配件（与 Promart 同类的全国性渠道）</td>
+          <td>覆盖利马与主要省会城市，是本地品牌（PRODAC 等）与中国进口货共同竞争的终端货架</td>
+          <td class="small-note">渠道观察</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="legend">说明：以上为公开可核验的代表性同行，并非完整名单；秘鲁还有大量中小进口商与区域五金店（如 Ferretería Palomino、Mallas Abrus 等），其规模与进口记录未在本次公开检索中完整核实，故未单列。表中“类型”为本报告按公开资料判断。<span class="source-ref">[7][8][9][11][13][14]</span></p>
+
+  <div class="grid-2">
+    <div class="card tight">
+      <h3 style="margin-top:0">竞争格局的三个判断</h3>
+      <ul style="margin-bottom:0">
+        <li><strong>高端/工程市场由本地与跨国品牌把持：</strong>PRODAC（Bekaert）与 Aceros Arequipa 掌握本地制造与工程渠道，Maccaferri 掌握石笼/边坡方案；中国出口方短期内更适合做“标准化成品 + 性价比”的补充供应。</li>
+        <li><strong>零售终端价格带清晰：</strong>malla olímpica 2″×2″、2 m 高、10 m 卷约 PEN 325；malla cuadrada 镀锌 90 cm 高按延米 PEN 5.9–8.9；malla hexagonal 3/4″ 约 PEN 4.9/延米。进口到岸价与终端价之间仍有渠道加价空间。<span class="source-ref">[11]</span></li>
+        <li><strong>进口商是更现实的合作对象：</strong>秘鲁本地制造以钢线和工程焊接网为主，围栏网成品大量进口；与本地进口商/分销商合作（贴牌、独家规格、库存前置）比直接攻零售连锁更快。</li>
+      </ul>
+    </div>
+    <div class="card tight">
+      <h3 style="margin-top:0">中国供应商的相对位置</h3>
+      <ul style="margin-bottom:0">
+        <li><strong>链式围栏网：</strong>中国已占镀锌款进口额 <strong>60.4%</strong>、浸塑款 <strong>81.2%</strong>，是绝对主力供应国；主要竞争来自智利（镀锌款 27.2%）的地理与关税优势。<span class="source-ref">[2]</span></li>
+        <li><strong>焊接网：</strong>镀锌电焊网中国占 68.5%、西班牙占 27.4%；非镀锌焊接网中国占 68.0%、法国占 29.6%——高端/特殊规格仍有欧洲份额。<span class="source-ref">[2]</span></li>
+        <li><strong>钢板网：</strong>西班牙占 52.8%，中国份额较小；这是中国供应商可争取的“进口替代”细分。<span class="source-ref">[2]</span></li>
+        <li><strong>不锈钢网：</strong>中国占 76.6%，但体量仅约 97 万美元，属矿业/工业利基。<span class="source-ref">[2]</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== 08 进入建议 ==================== -->
+<section id="action">
+  <h2><span class="no">08</span>对中国出口方的行动建议</h2>
+  <p class="lead">基于“链式围栏网热度第一、焊接网增长最快、中国已是主供应国但价格竞争激烈”的判断，建议按“主推走量款 + 第二增长曲线 + 工程利基”三层布局秘鲁市场。</p>
+
+  <div class="card">
+    <h3 style="margin-top:0">产品与报价策略</h3>
+    <ol>
+      <li><strong>主推走量款（链式围栏网）：</strong>2″×2″ 网孔、N°12（≈2.6 mm）丝径、热镀锌 60–120 g/m²、高 1.8–2.0 m、卷长 20 m；同时提供 PVC 浸塑绿色款（0.4 mm PVC、抗 UV）。目标 CIF 价参考 2025 年秘鲁进口均价 <strong>$985–1,130/吨</strong>，以“稳定锌层 + 足米足重 + 交期”做差异化，而不是单纯压价。<span class="source-ref">[1][2][9][13]</span></li>
+      <li><strong>第二增长曲线（焊接网）：</strong>镀锌电焊网 1/2″–1″ 方形、90 cm–1.2 m 宽、2.0–2.5 mm 丝径、按卷/按米；工程款可做 ASTM A497 对应规格（丝径 3–4 mm、网孔 10×10/15×15 cm、板 2.4×6 m）。2025 年焊接网进口同比 +15.5%，增速高于链式网。<span class="source-ref">[1][7]</span></li>
+      <li><strong>工程利基（石笼网/钢板网）：</strong>石笼 2×1×1 m、80×100 mm 网孔、2.7–3.0 mm 丝径，面向矿业与河道治理；钢板网可针对西班牙 52.8% 的份额做进口替代。<span class="source-ref">[2][9][14]</span></li>
+      <li><strong>报价口径：</strong>同时给出 FOB 与 CIF Callao；提供西班牙语报价单、公制规格（m/mm/N° 线号）与装柜方案（20GP/40HQ 卷材装载量）。</li>
+    </ol>
+  </div>
+
+  <div class="grid-2">
+    <div class="card tight">
+      <h3 style="margin-top:0">渠道与合作模式</h3>
+      <ul style="margin-bottom:0">
+        <li><strong>优先合作本地进口商/分销商：</strong>秘鲁围栏网成品以进口为主，本地进口商掌握五金店与工程客户；可提供贴牌（private label）、区域独家、库存前置（本地仓）等条件。</li>
+        <li><strong>对接全国零售连锁的供应商体系：</strong>Promart、Sodimac、Maestro 的货架由本地品牌与进口商供货；直接进入门槛高，但可通过本地合作伙伴进入。</li>
+        <li><strong>工程与矿业项目：</strong>通过本地工程材料商（如 Maccaferri 类方案商）或直接参与矿业、市政、河道治理项目招标。</li>
+      </ul>
+    </div>
+    <div class="card tight">
+      <h3 style="margin-top:0">风险与注意事项</h3>
+      <ul style="margin-bottom:0">
+        <li><strong>价格战：</strong>2025 年进口均价同比 -17.6%，中国供应商之间竞争激烈；应避免以牺牲锌层/丝径为代价的低价，防止被本地工程客户排除。</li>
+        <li><strong>智利竞争：</strong>智利在镀锌链式网占 27.2%，享有地理与关税优势；中国供应商需以规格齐全、交期稳定与价格综合取胜。</li>
+        <li><strong>本地制造替代：</strong>PRODAC（Bekaert）与 Aceros Arequipa 在焊接网、工程网有本地产能，标准品可能面临本地价格竞争。</li>
+        <li><strong>合规与语言：</strong>产品标签、包装与安装说明使用西班牙语；工程采购常引用 ASTM/ISO 标准，报价时附检测报告（锌层、抗拉、丝径）。</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== 09 数据来源 ==================== -->
+<section id="sources">
+  <h2><span class="no">09</span>数据来源与检索说明</h2>
+  <p class="lead">市场与贸易数据优先采用英文公开资料（联合国商品贸易数据库、世界银行 WITS、6Wresearch、Andina 英文版、NYT 等）；当地同行与零售规格信息来自秘鲁本地企业官网与零售目录（西班牙语，已标注 ES）。<strong>未使用任何中文搜索结果。</strong></p>
+
+  <ol class="sources">
+    <li>
+      <div class="src-title">UN Comtrade / World Bank WITS — Peru imports of HS 7314 (2022–2025) <span class="src-lang">EN</span></div>
+      <div class="src-meta"><a href="https://wits.worldbank.org/trade/comtrade/en/country/PER/year/2025/tradeflow/Imports/partner/WLD/product/7314" target="_blank" rel="noopener">wits.worldbank.org/trade/comtrade/en/country/PER/year/2025/tradeflow/Imports/partner/WLD/product/7314</a></div>
+      <div class="src-use">用途：HS 7314 及十个六位编码的进口额（CIF）、净重、年度趋势、进口均价；2025 年为最新完整年度。</div>
+    </li>
+    <li>
+      <div class="src-title">UN Comtrade / World Bank WITS — Peru import partner breakdown by HS code (2024–2025) <span class="src-lang">EN</span></div>
+      <div class="src-meta"><a href="https://wits.worldbank.org/trade/comtrade/en/country/PER/year/2025/tradeflow/Imports/partner/ALL/product/731441" target="_blank" rel="noopener">wits.worldbank.org/.../partner/ALL/product/731441</a>（另核 731431、731439、731414、731420、731442、731449、731450 同结构页面）</div>
+      <div class="src-use">用途：各产品编码的前五大进口来源国及金额（中国、智利、西班牙、法国、瑞士等）。</div>
+    </li>
+    <li>
+      <div class="src-title">6Wresearch — Peru Security Fencing Market (2026–2032) <span class="src-lang">EN</span></div>
+      <div class="src-meta"><a href="https://www.6wresearch.com/industry-report/peru-security-fencing-market" target="_blank" rel="noopener">6wresearch.com/industry-report/peru-security-fencing-market</a></div>
+      <div class="src-use">用途：秘鲁安全围栏进口 2020–2024 年 CAGR 6.95%、2023→2024 年增长 51.03%，主要来源国 China、Chile、Colombia、Spain、South Africa。</div>
+    </li>
+    <li>
+      <div class="src-title">Andina（秘鲁国家通讯社，英文版）— Peru grew 3.4% in 2025 <span class="src-lang">EN</span></div>
+      <div class="src-meta"><a href="https://andina.pe/ingles/noticia-in-line-with-mef-estimates-peru-grew-34-in-2025-1063356.aspx" target="_blank" rel="noopener">andina.pe/ingles/noticia-in-line-with-mef-estimates-peru-grew-34-in-2025-1063356.aspx</a></div>
+      <div class="src-use">用途：2025 年秘鲁 GDP +3.4%，建筑业 +6.7% 领涨，农业 +4.8%，采矿业 +1.4%。</div>
+    </li>
+    <li>
+      <div class="src-title">Andina（英文版）— Peru's mining production rises by end-2025 <span class="src-lang">EN</span></div>
+      <div class="src-meta"><a href="https://andina.pe/ingles/noticia-perus-mining-production-of-several-metals-rises-by-end2025-1066857.aspx" target="_blank" rel="noopener">andina.pe/ingles/noticia-perus-mining-production-of-several-metals-rises-by-end2025-1066857.aspx</a></div>
+      <div class="src-use">用途：2025 年铜产量 276.98 万吨（+1.2%，历史最高）、锌 +18.6%、银 +7.1%，矿业需求驱动。</div>
+    </li>
+    <li>
+      <div class="src-title">The New York Times — Gangs Terrorize Peru in an Epidemic of Extortion（2025-06-10）<span class="src-lang">EN</span></div>
+      <div class="src-meta"><a href="https://www.nytimes.com/2025/06/10/world/americas/peru-gang-violence-extortions.html" target="_blank" rel="noopener">nytimes.com/2025/06/10/world/americas/peru-gang-violence-extortions.html</a></div>
+      <div class="src-use">用途：2025 年秘鲁敲诈勒索与帮派暴力的背景，佐证住宅/商铺周界安防需求。</div>
+    </li>
+    <li>
+      <div class="src-title">Aceros Arequipa — Mallas Electrosoldadas ASTM A497 产品技术资料（PDF）<span class="src-lang es">ES</span></div>
+      <div class="src-meta"><a href="https://acerosarequipa.com/sites/default/files/fichas/2026-01/HT%20MALLAS%20ELECTROSOLDADAS%20F167%2003ENE%2026%20vf.pdf" target="_blank" rel="noopener">acerosarequipa.com/.../HT MALLAS ELECTROSOLDADAS F167 03ENE 26 vf.pdf</a></div>
+      <div class="src-use">用途：秘鲁本地焊接钢筋网规格（丝径 4–8 mm、板 2.4×6 m、网孔 100–400 mm、ASTM A496/A497/A1064 标准）。</div>
+    </li>
+    <li>
+      <div class="src-title">PRODAC Bekaert — 官网（英文/西语）及 Bekaert 全球布局页 <span class="src-lang intl">EN</span></div>
+      <div class="src-meta"><a href="https://prodac.pe/en/" target="_blank" rel="noopener">prodac.pe/en/</a>；<a href="https://www.bekaert.com/en/about-us/global-presence" target="_blank" rel="noopener">bekaert.com/en/about-us/global-presence</a>（Prodac SA, PE-Callao）</div>
+      <div class="src-use">用途：确认 PRODAC 为 Bekaert 集团秘鲁公司（Callao），产品覆盖 mallas、alambres 等，并获 OEA 认证。</div>
+    </li>
+    <li>
+      <div class="src-title">Corporación ADHARA — 官网、产品目录与 Malla Olímpica 产品页 <span class="src-lang es">ES</span></div>
+      <div class="src-meta"><a href="https://www.adhara.pe/" target="_blank" rel="noopener">adhara.pe</a>；产品页：<a href="https://www.adhara.pe/producto/malla-olimpica-de-alambre-galvanizado-n10-cocada-2x2-rollo-2x20mts/" target="_blank" rel="noopener">malla olímpica galvanizada N°10 2×2″ 2×20 m</a></div>
+      <div class="src-use">用途：本地制造商/进口商产品线（malla olímpica、electrosoldada、zaranda、gavión、concertina 等）与热卖规格证据。</div>
+    </li>
+    <li>
+      <div class="src-title">IDB Invest — Los Portales 社会住房融资（秘鲁住房需求背景）<span class="src-lang">EN</span></div>
+      <div class="src-meta"><a href="https://idbinvest.org/en/news-media/idb-invest-finances-leading-developer-los-portales-expand-access-social-housing-peru" target="_blank" rel="noopener">idbinvest.org/en/news-media/idb-invest-finances-leading-developer-los-portales-expand-access-social-housing-peru</a></div>
+      <div class="src-use">用途：秘鲁社会住房与自建住房需求背景，间接支撑焊接网与围栏网需求。</div>
+    </li>
+    <li>
+      <div class="src-title">Promart（秘鲁五金建材零售）— 金属网产品在售页面 <span class="src-lang es">ES</span></div>
+      <div class="src-meta"><a href="https://www.promart.pe/malla-olimpica-galv-12-50x50-2x10m/p" target="_blank" rel="noopener">promart.pe/malla-olimpica-galv-12-50x50-2x10m/p</a>（PEN 325）；另有 malla cuadrada / hexagonal / PVC 多款在售页</div>
+      <div class="src-use">用途：零售价格带与规格（malla olímpica 2 m×10 m、malla cuadrada 90 cm 按延米、hexagonal 3/4″ 等）。</div>
+    </li>
+    <li>
+      <div class="src-title">Reuters — 秘鲁运输商因治安与敲诈抗议（2025-10）<span class="src-lang es">ES</span></div>
+      <div class="src-meta"><a href="https://www.reuters.com/es/mundo/KUX6YVBSWFLXDBXHHBHMEV7SIM-2025-10-06/" target="_blank" rel="noopener">reuters.com/es/mundo/...-2025-10-06</a></div>
+      <div class="src-use">用途：交叉印证 2025 年秘鲁治安/敲诈问题对安防类产品需求的推动。</div>
+    </li>
+    <li>
+      <div class="src-title">Fabricación de Mallas — 官网与产品页（含“Más vendido”标识）<span class="src-lang es">ES</span></div>
+      <div class="src-meta"><a href="https://www.fabricaciondemallas.com/" target="_blank" rel="noopener">fabricaciondemallas.com</a>；示例产品页：<a href="https://www.fabricaciondemallas.com/product-page/malla-olimpica-galvanizada-12-2x2-150x20m" target="_blank" rel="noopener">malla olímpica galvanizada #12 2×2″ 1.50×20 m</a></div>
+      <div class="src-use">用途：本地制造/进口商的最畅销产品标识与具体规格（#12、2×2″、1.5/2×20 m；gavión 5×1×1 m；concertina 18″/24″；malla ganadera 9/10 线）。</div>
+    </li>
+    <li>
+      <div class="src-title">Maccaferri Perú — 双绞合网与石笼工程方案 <span class="src-lang intl">EN/ES</span></div>
+      <div class="src-meta"><a href="https://www.maccaferri.com/pe/" target="_blank" rel="noopener">maccaferri.com/pe/</a></div>
+      <div class="src-use">用途：秘鲁石笼网/边坡与河道治理工程渠道的代表性方案商。</div>
+    </li>
+  </ol>
+  <p class="legend">检索方式：以英文关键词为主、西语关键词为辅检索并逐页核对原始页面；贸易数据以联合国商品贸易数据库为准，市场数据引用 6Wresearch 公开摘要页，本地信息引用秘鲁企业官网与零售页面。检索与报告生成日期：2026 年 12 月 10 日。</p>
+</section>
+
+<!-- ==================== 10 附录 ==================== -->
+<section id="appendix">
+  <h2><span class="no">10</span>附录：HS 7314 全量进口数据与来源国结构</h2>
+
+  <h3>附表 A：HS 7314 各六位编码进口额与进口量（2022–2025）</h3>
+  <div class="table-wrap">
+    <table class="matrix">
+      <thead>
+        <tr><th>HS 编码</th><th>产品（英文/中文）</th><th class="num">2022 额</th><th class="num">2023 额</th><th class="num">2024 额</th><th class="num">2025 额</th><th class="num">2025 量</th><th class="num">同比</th><th class="num">2025 均价</th><th class="num">占比</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>7314.12</td><td>Endless bands, stainless / 不锈钢环带</td><td class="num">$0.13M</td><td class="num">$0.14M</td><td class="num">$0.19M</td><td class="num">$0.17M</td><td class="num">6 t</td><td class="num down">-10.1%</td><td class="num">$26,825/t</td><td class="num">0.8%</td></tr>
+        <tr><td>7314.14</td><td>Woven cloth, stainless / 不锈钢编织网</td><td class="num">$1.57M</td><td class="num">$1.27M</td><td class="num">$0.93M</td><td class="num">$0.97M</td><td class="num">237 t</td><td class="num up">+4.3%</td><td class="num">$4,104/t</td><td class="num">4.7%</td></tr>
+        <tr><td>7314.19</td><td>Woven cloth, not stainless / 普通编织网</td><td class="num">$1.01M</td><td class="num">$0.61M</td><td class="num">$0.46M</td><td class="num">$1.00M</td><td class="num">460 t</td><td class="num up">+118.8%</td><td class="num">$2,181/t</td><td class="num">4.8%</td></tr>
+        <tr><td>7314.20</td><td>Welded mesh ≥3 mm / 大网孔焊接网</td><td class="num">$0.44M</td><td class="num">$0.99M</td><td class="num">$0.85M</td><td class="num">$1.33M</td><td class="num">525 t</td><td class="num up">+57.1%</td><td class="num">$2,530/t</td><td class="num">6.4%</td></tr>
+        <tr><td>7314.31</td><td>Welded, zinc-coated / 镀锌电焊网</td><td class="num">$1.38M</td><td class="num">$0.58M</td><td class="num">$1.54M</td><td class="num">$1.80M</td><td class="num">1,629 t</td><td class="num up">+16.9%</td><td class="num">$1,102/t</td><td class="num">8.7%</td></tr>
+        <tr><td>7314.39</td><td>Welded, not galvanized / 非镀锌焊接网</td><td class="num">$0.77M</td><td class="num">$0.96M</td><td class="num">$2.42M</td><td class="num">$2.77M</td><td class="num">2,267 t</td><td class="num up">+14.7%</td><td class="num">$1,222/t</td><td class="num">13.4%</td></tr>
+        <tr style="background:#fff8e6"><td><strong>7314.41</strong></td><td><strong>Plated/coated with zinc / 镀锌链式围栏网类</strong></td><td class="num">$3.90M</td><td class="num">$3.32M</td><td class="num">$5.43M</td><td class="num"><strong>$5.27M</strong></td><td class="num"><strong>4,663 t</strong></td><td class="num down">-3.1%</td><td class="num">$1,130/t</td><td class="num"><strong>25.4%</strong></td></tr>
+        <tr style="background:#fff8e6"><td><strong>7314.42</strong></td><td><strong>Coated with plastics / PVC 浸塑网类</strong></td><td class="num">$2.40M</td><td class="num">$2.11M</td><td class="num">$2.55M<sup>*</sup></td><td class="num"><strong>$3.65M</strong></td><td class="num"><strong>3,701 t</strong></td><td class="num up">+43.0%</td><td class="num">$985/t</td><td class="num"><strong>17.6%</strong></td></tr>
+        <tr><td>7314.49</td><td>Coated other materials / 其它涂层网</td><td class="num">$1.24M</td><td class="num">$1.11M</td><td class="num">$2.62M</td><td class="num">$2.41M</td><td class="num">1,599 t</td><td class="num down">-7.8%</td><td class="num">$1,509/t</td><td class="num">11.6%</td></tr>
+        <tr><td>7314.50</td><td>Expanded metal / 钢板网</td><td class="num">$1.15M</td><td class="num">$0.95M</td><td class="num">$1.44M</td><td class="num">$1.38M</td><td class="num">671 t</td><td class="num down">-4.3%</td><td class="num">$2,053/t</td><td class="num">6.6%</td></tr>
+        <tr style="background:#eef3f9"><td colspan="2"><strong>合计 HS 7314</strong></td><td class="num"><strong>$13.99M</strong></td><td class="num"><strong>$12.04M</strong></td><td class="num"><strong>$18.42M</strong></td><td class="num"><strong>$20.74M</strong></td><td class="num"><strong>15,758 t</strong></td><td class="num up"><strong>+12.6%</strong></td><td class="num"><strong>$1,316/t</strong></td><td class="num"><strong>100%</strong></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="legend">数据来源：UN Comtrade（经 WITS 查询）。金额为 CIF 美元；进口量为净重。<sup>*</sup> 7314.42 的 2024 年进口量未单独公布，按当年 HS 7314 合计净重减去其它九项净重推算约 2,460 吨，仅供量级参考。各分项四舍五入，合计可能与 100% 略有差异。<span class="source-ref">[1]</span></p>
+
+  <h3>附表 B：2025 年主要编码的进口来源结构</h3>
+  <div class="table-wrap">
+    <table class="matrix">
+      <thead>
+        <tr><th>HS 编码（产品）</th><th class="num">2025 进口额</th><th>前五大来源国及占比</th><th>说明</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><strong>7314.41</strong> 镀锌链式围栏网类</td><td class="num">$5.27M</td><td>中国 60.4%、智利 27.2%、瑞士 8.0%、墨西哥 3.2%、西班牙 0.8%</td><td>中国主导，智利凭地理优势居第二</td></tr>
+        <tr><td><strong>7314.42</strong> PVC 浸塑网类</td><td class="num">$3.65M</td><td>中国 81.2%，其余为智利、美国等小额</td><td>中国份额最高，颜色/抗 UV 是差异点</td></tr>
+        <tr><td><strong>7314.31</strong> 镀锌电焊网</td><td class="num">$1.80M</td><td>中国 68.5%、西班牙 27.4%、南非 2.1%</td><td>西班牙在高端/特殊规格仍有份额</td></tr>
+        <tr><td><strong>7314.39</strong> 非镀锌焊接网</td><td class="num">$2.77M</td><td>中国 68.0%、法国 29.6%</td><td>2024 年法国占比近半，2025 年中国反超</td></tr>
+        <tr><td><strong>7314.14</strong> 不锈钢编织网</td><td class="num">$0.97M</td><td>中国 76.6%、意大利 8.4%、德国 4.9%、美国 2.6%</td><td>矿业/工业利基，单价最高</td></tr>
+        <tr><td><strong>7314.20</strong> 大网孔焊接网</td><td class="num">$1.33M</td><td>智利 84.7%、中国 6.5%、德国 3.3%</td><td>智利几乎垄断，中国可争取替代</td></tr>
+        <tr><td><strong>7314.50</strong> 钢板网</td><td class="num">$1.38M</td><td>西班牙 52.8%，其余主要为中国等</td><td>西班牙主导，属建筑装饰/工业利基</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="legend">数据来源：UN Comtrade（经 WITS 查询），2025 年；国家按 UN M49 代码映射。<span class="source-ref">[2]</span></p>
+
+  <h3>附表 C：2024 年 HS 7314 合计进口来源（交叉参考）</h3>
+  <div class="table-wrap">
+    <table class="matrix">
+      <thead><tr><th>来源国</th><th class="num">进口额</th><th class="num">占比</th><th class="num">进口量</th></tr></thead>
+      <tbody>
+        <tr><td><strong>中国</strong></td><td class="num">$11.29M</td><td class="num">61.3%</td><td class="num">9,461 t</td></tr>
+        <tr><td>智利</td><td class="num">$2.15M</td><td class="num">11.7%</td><td class="num">1,025 t</td></tr>
+        <tr><td>西班牙</td><td class="num">$1.90M</td><td class="num">10.3%</td><td class="num">520 t</td></tr>
+        <tr><td>美国</td><td class="num">$0.75M</td><td class="num">4.1%</td><td class="num">30 t</td></tr>
+        <tr><td>巴西</td><td class="num">$0.49M</td><td class="num">2.7%</td><td class="num">91 t</td></tr>
+        <tr><td>其他</td><td class="num">$1.83M</td><td class="num">9.9%</td><td class="num">407 t</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="legend">数据来源：UN Comtrade / WITS，2024 年 HS 7314 合计（进口额 $18.42M、进口量 11,535 t）。<span class="source-ref">[2]</span></p>
+
+  <div class="divider"></div>
+  <p class="disclaimer"><strong>免责声明与数据说明：</strong>本报告由 AI 研究代理根据上述公开资料整理，用于市场调研参考，不构成投资或贸易决策建议。贸易数据为海关统计口径（CIF 金额、净重），可能因统计时点、汇率与编码调整而变化；2025 年为秘鲁海关最新完整年度数据。HS 7314.41/7314.42 为产品族编码（同时覆盖链式围栏网、六角网、石笼网等），其中链式围栏网为占比最大的具体产品，但无法在海关层面进一步拆分，这是本报告最主要的数据局限。本报告未使用中文搜索结果；当地同行信息来自秘鲁本地企业官网与零售页面，其产品与价格可能随时间和渠道变化。报告日期：2026年12月10日。</p>
+  <div class="footer">Peru Metal Mesh Market Heat Report · 2026-12-10 · English sources preferred, local Spanish sources labelled</div>
+</section>
+
+</div>
+</body>
+</html>
